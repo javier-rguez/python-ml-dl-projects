@@ -65,3 +65,5 @@ Projects focused on the development, training, and evaluation of neural networks
 - **Flower Image Classification:** Image classification across 12 flower categories using Convolutional Neural Networks (CNNs).
 - **Animal Image Classification:** Classification of 10 animal categories using Transfer Learning with a ResNet50V2 model pretrained on ImageNet.
 - **Bank Marketing Analysis:** Final Deep Learning project focused on bank marketing data analysis using neural networks.
+
+⚠️ This repository is publicly available exclusively for technical review purposes. Please do not redistribute its contents.
