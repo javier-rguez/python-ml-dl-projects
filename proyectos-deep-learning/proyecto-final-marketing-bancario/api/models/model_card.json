@@ -1,0 +1,32 @@
+{
+  "name": "bank-marketing-mlp",
+  "version": "1.0.0",
+  "variant": "MLP reducida (7 var.)",
+  "task": "Probabilidad de que un cliente contrate un depósito a plazo (y = yes)",
+  "architecture": "MLP: Dense(64, ReLU) - Dropout(0.2) - Dense(32, ReLU) - Dropout(0.2) - Dense(1, Sigmoid)",
+  "features": [
+    "nr.employed",
+    "emp.var.rate",
+    "poutcome",
+    "cons.conf.idx",
+    "month",
+    "cons.price.idx",
+    "contact"
+  ],
+  "threshold": 0.6544,
+  "class_weight": "balanced",
+  "training_rows": 28823,
+  "metrics_test": {
+    "Accuracy": 0.8808,
+    "Precision": 0.4744,
+    "Recall": 0.5316,
+    "F1": 0.5014,
+    "ROC-AUC": 0.8158,
+    "PR-AUC": 0.4573
+  },
+  "versions": {
+    "tensorflow": "2.21.0",
+    "scikit-learn": "1.6.1"
+  },
+  "limitations": "Entrenado con datos de un banco portugués de 2008-2010. Las variables macroeconómicas deben corresponder al momento de la campaña."
+}
