@@ -45,7 +45,7 @@ Running the project is not required. Its operation is documented in the attached
 - conclusions.
 - future enhancements.
 
-[View project report (PDF)](MemoriaProyectoFinal_javier_rodriguez_guillen.pdf)
+[View project report (PDF)](ProjectMemory.pdf)
 
 ---
 
@@ -96,4 +96,4 @@ No es necesario ejecutar el proyecto. El funcionamiento está documentado en la 
 - conclusiones.
 - evolutivos del proyecto.
 
-[Ver memoria del proyecto (PDF)](MemoriaProyectoFinal_javier_rodriguez_guillen.pdf)
+[Ver memoria del proyecto (PDF)](ProjectMemory.pdf)
