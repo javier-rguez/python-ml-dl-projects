@@ -1,4 +1,33 @@
-# Proyecto Final - Especialización en Inteligencia Artificial
+# 🇬🇧 Final Project - Specialization in Artificial Intelligence
+
+This project analyzes a dataset of traffic accidents in the Community of Madrid during the 2019–2024 period. The goal is to predict the severity of injuries sustained by victims using supervised Machine Learning techniques.
+
+## Objective
+
+To develop a classification model capable of predicting the injury severity level of accident victims based on variables such as age, sex, type of accident, weather conditions, etc.
+
+## Techniques Used
+
+- Data cleaning and preprocessing
+- Exploratory data analysis
+- Supervised models: Decision Trees, Random Forest, and Gradient Boosting.
+- Performance evaluation (accuracy, F1-score, confusion matrix)
+
+## Important ⚠️
+
+This project was developed as the final project for the **Specialization in Artificial Intelligence**. At that time, **techniques such as cross-validation had not yet been covered**, so they **are not included** in this analysis.
+
+## Dataset
+
+The dataset is publicly accessible and located in the `datasets/` folder. It was extracted from the Community of Madrid's open data portal.
+
+## Documentation
+
+📄 [See project memory (PDF)](Memoria_Proyecto_Final_IA_javier_rguez_guillen.pdf)
+
+---
+
+# 🇪🇸 Proyecto Final - Especialización en Inteligencia Artificial
 
 Este proyecto analiza un conjunto de datos sobre accidentes de tráfico en la Comunidad de Madrid en el periodo 2019-2024. Se pretende predecir el grado de lesividad de las víctimas, aplicando técnicas de Machine Learning supervisado.
 

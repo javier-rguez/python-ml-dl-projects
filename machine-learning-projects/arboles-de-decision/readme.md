@@ -1,4 +1,16 @@
-# Árboles de Decisión
+# 🇬🇧 Decision Trees
+
+Implementation of classification trees to predict categorical variables from structured data.
+
+## Contents
+- Dataset description and analysis.
+- Training with Decision Tree and Random Forest models.
+- Analysis and visualization of tree depth (Gini index).
+- Model evaluation using confusion matrix and classification reports.
+
+---
+
+# 🇪🇸 Árboles de Decisión
 
 Implementación de árboles de clasificación para predecir variables categóricas a partir de datos estructurados.
 
