@@ -23,7 +23,7 @@ The dataset is publicly accessible and located in the `datasets/` folder. It was
 
 ## Documentation
 
-📄 [See project memory (PDF)](Memoria_Proyecto_Final_IA_javier_rguez_guillen.pdf)
+📄 [See project memory (PDF)](Project_Memory_IA.pdf)
 
 ---
 
@@ -52,4 +52,4 @@ El conjunto de datos es de acceso público y se encuentra en la carpeta `dataset
 
 ## Documentación
 
-📄 [Ver memoria del proyecto (PDF)](Memoria_Proyecto_Final_IA_javier_rguez_guillen.pdf)
+📄 [Ver memoria del proyecto (PDF)](Project_Memory_IA.pdf)
